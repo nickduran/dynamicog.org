@@ -31,7 +31,7 @@ director:
 lab_manager:
   - name: Farhana Anisha
     role: Lab Manager
-    image: # e.g. farhana_anisha.jpg — add to assets/img/people/
+    image: farhana_anisha.jpg
 
 # Current graduate students (fill in as you recruit at UT).
 # To add a photo: drop a square-ish image in assets/img/people/ and set `image:`
